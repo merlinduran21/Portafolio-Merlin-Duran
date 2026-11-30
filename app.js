@@ -18,31 +18,31 @@
 var HERRAMIENTAS = [
 	{
 		nombre: 'Power BI',
-		rol: 'Dashboards y Business Intelligence',
+		//rol: 'Dashboards y Business Intelligence',
 		icono: 'icon-tool-powerbi',
 		claseIcono: 'tool-icon--powerbi'
 	},
 	{
 		nombre: 'Excel',
-		rol: 'Análisis, limpieza y modelado',
+		//rol: 'Análisis, limpieza y modelado',
 		icono: 'icon-tool-excel',
 		claseIcono: 'tool-icon--excel'
 	},
 	{
 		nombre: 'Power Query',
-		rol: 'Extracción y transformación (ETL)',
+		//rol: 'Extracción y transformación (ETL)',
 		icono: 'icon-tool-powerquery',
 		claseIcono: 'tool-icon--powerquery'
 	},
 	{
 		nombre: 'SQL Server',
-		rol: 'Gestión y consulta de bases de datos',
+		//rol: 'Gestión y consulta de bases de datos',
 		icono: 'icon-tool-sqlserver',
 		claseIcono: 'tool-icon--sqlserver'
 	},
 	{
 		nombre: 'Python',
-		rol: 'Análisis y automatización de datos',
+		//rol: 'Análisis y automatización de datos',
 		icono: 'icon-tool-python',
 		claseIcono: 'tool-icon--python'
 	}
